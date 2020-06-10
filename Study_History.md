@@ -10,9 +10,13 @@
 * 1일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/6
 
 ### 티티님_아파치 플링크
-* 책이름 : 아파치_플링크
+* 책이름 : (잘모름)
 * 1일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/8
 
 ### 웅님_헤드퍼스트_디자인패턴
 * 책이름 : 헤드퍼스트 디자인패턴
-* 1일차 History : 
+* 1일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/9
+
+### 뚝배기님_실전_아파치_카프카
+* 책이름: 실전! 아파치 카프카
+* 1일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/7
