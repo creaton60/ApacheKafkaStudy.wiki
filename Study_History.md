@@ -48,4 +48,4 @@
 * 2일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/14
 * 3일차 History : 육아로 인해 불참하심
 * 4일차 History : 건너뜀.
-* 5일차 History :
+* 5일차 History : 육아로 인해 불참하심
