@@ -42,7 +42,7 @@
 * 4일차 History : 건너뜀.
 * 5일차 History :
 
-### 쿍님_
+### 쿍님_Google at Software Engineering
 * 책이름: Google at Software Engineering
 * 1일차 History : 육아로 인해 불참하심
 * 2일차 History : https://github.com/creaton60/ApacheKafkaStudy/issues/14
